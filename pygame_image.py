@@ -27,15 +27,26 @@ def main():
         screen.blit(bg_img, [-x+3200, 0])
 
         key_list = pg.key.get_pressed()
+        # if key_list[pg.K_UP]:
+        #     kk_rct.move_ip((0,-1))
+        # if key_list[pg.K_DOWN]:
+        #     kk_rct.move_ip((0,1))
+        # if key_list[pg.K_LEFT]:
+        #     kk_rct.move_ip((-1,0))
+        # if key_list[pg.K_RIGHT]:
+        #     kk_rct.move_ip((2,0))
+        # kk_rct.move_ip((-1,0))
+        kx = -1
+        ky = 0 
         if key_list[pg.K_UP]:
-            kk_rct.move_ip((0,-1))
+            ky -= 1
         if key_list[pg.K_DOWN]:
-            kk_rct.move_ip((0,1))
+            ky += 1
         if key_list[pg.K_LEFT]:
-            kk_rct.move_ip((-1,0))
+            kx -= 1
         if key_list[pg.K_RIGHT]:
-            kk_rct.move_ip((2,0))
-        kk_rct.move_ip((-1,0))
+            kx += 2
+        kk_rct.move_ip((kx,ky)) 
         screen.blit(kk_img,kk_rct)
         # screen.blit(kk_img, [300,200]) #練習４
         pg.display.update()
