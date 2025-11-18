@@ -34,7 +34,8 @@ def main():
         if key_list[pg.K_LEFT]:
             kk_rct.move_ip((-1,0))
         if key_list[pg.K_RIGHT]:
-            kk_rct.move_ip((1,0))
+            kk_rct.move_ip((2,0))
+        kk_rct.move_ip((-1,0))
         screen.blit(kk_img,kk_rct)
         # screen.blit(kk_img, [300,200]) #練習４
         pg.display.update()
