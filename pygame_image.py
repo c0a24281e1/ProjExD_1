@@ -19,6 +19,7 @@ def main():
 
         x = tmr                       #練習5     
         screen.blit(bg_img, [-x, 0])  #練習5
+        screen.blit(bg_img, [-x+1600, 0])  #練習7
         screen.blit(kk_img, [300,200]) #練習４
         pg.display.update()
         tmr += 1       
